@@ -1,0 +1,38 @@
+Time resolution is 1 ps
+ Block Memory Generator module loading initial data...
+ Block Memory Generator data initialization complete.
+Block Memory Generator module tb_top_rekey.dut.u_bram.inst.native_mem_module.blk_mem_gen_v8_4_12_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+=== Phase 1: full inference while re-keys run every 1 s (sim time)
+[28605000] model_key_valid
+[4022135000] weights_loaded (re-keys so far: 31)
+[4807135000] image_ready
+[17152925000] result byte on pc_tx = 7 (expected 7)
+OK  : phase 1: result byte = 7
+OK  : phase 1: exactly one result byte
+OK  : phase 1: digit LEDs show 7
+OK  : phase 1: all 10 FC2 scores exact
+     re-keys completed during phase 1: 133 (key requests answered: 134)
+OK  : phase 1: at least 100 re-keys during the inference
+OK  : phase 1: no NAK
+OK  : phase 1: no lockout
+OK  : phase 1: LED0 on
+=== Phase 2: reset, boot, image accepted, then the ESP goes silent
+[21269395000] second boot: key valid, weights loaded
+[22054395000] image_ready - CNN running, ESP goes silent now
+[22583185000] lockout after 52879 cycles
+OK  : phase 2: silent ESP -> lockout
+OK  : phase 2: lockout came before the CNN finished
+OK  : phase 2: LED0 off during lockout
+OK  : phase 2: internal model_key_valid still 1
+OK  : phase 2: second image ignored (no image writes)
+OK  : phase 2: CNN still finished internally
+OK  : phase 2: internal result is 7 (but not sent)
+OK  : phase 2: result byte NOT sent during lockout
+OK  : phase 2: result LED dark
+OK  : phase 2: digit LEDs dark
+=== Phase 3: reset with the ESP back
+OK  : phase 3: boots again, LED0 on
+OK  : phase 3: lockout cleared by reset
+OK  : phase 3: re-key succeeds again
+PASS: re-key runs during inference without disturbing it; lockout blocks image, result and LEDs; reset recovers
+$finish called at time : 34576145 ns : File "C:/Projects/chaoscrypt_fpga_core_v2/chaoscrypt_fpga_core_v2.srcs/sim_1/new/tb_top_rekey.v" Line 284

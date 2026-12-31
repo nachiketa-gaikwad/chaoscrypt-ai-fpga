@@ -1,0 +1,391 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Fri Oct 23 15:40:32 2026
+| Host         : LAPTOP-9U6VO7MU running 64-bit major release  (build 9200)
+| Command      : report_methodology -file top_board_methodology_drc_routed.rpt -pb top_board_methodology_drc_routed.pb -rpx top_board_methodology_drc_routed.rpx
+| Design       : top_board
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Fully Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: checkpoint_top_board
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 70
++----------+----------+--------------------------------------------------------+--------+
+| Rule     | Severity | Description                                            | Checks |
++----------+----------+--------------------------------------------------------+--------+
+| LUTAR-1  | Warning  | LUT drives async reset alert                           | 1      |
+| SYNTH-6  | Warning  | Timing of a RAM block might be sub-optimal             | 13     |
+| SYNTH-10 | Warning  | Wide multiplier                                        | 54     |
+| ULMTCS-1 | Warning  | Control Sets use limits recommend reduction            | 1      |
+| XDCC-7   | Warning  | Scoped Clock constraint overwritten on the same source | 1      |
++----------+----------+--------------------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell u_core/rst_sync[1]_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) u_core/rst_sync_reg[0]/CLR, u_core/rst_sync_reg[1]/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+SYNTH-6#1 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance u_core/u_c2ibuf/act_buf_reg, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#2 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance u_core/u_c2wbuf/w2_buf_reg_0, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#3 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance u_core/u_c2wbuf/w2_buf_reg_1, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#4 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance u_core/u_fc1wbuf/w_buf_reg_1_0, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#5 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance u_core/u_fc1wbuf/w_buf_reg_1_1, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#6 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance u_core/u_fc1wbuf/w_buf_reg_1_2, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#7 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance u_core/u_fc1wbuf/w_buf_reg_1_3, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#8 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance u_core/u_fc1wbuf/w_buf_reg_1_4, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#9 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance u_core/u_fc1wbuf/w_buf_reg_1_5, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#10 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance u_core/u_fc1wbuf/w_buf_reg_1_6, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#11 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance u_core/u_fc1wbuf/w_buf_reg_1_7, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#12 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance u_core/u_fc2wbuf/w_buf_reg, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#13 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance u_core/u_pool2buf/pool2_buf_reg, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-10#1 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod10 of size 14x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#2 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod10__0 of size 18x14, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#3 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod10__1 of size 14x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#4 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod10__10 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#5 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod10__2 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#6 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod10__3 of size 14x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#7 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod10__4 of size 18x14, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#8 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod10__5 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#9 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod10__6 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#10 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod10__7 of size 18x14, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#11 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod10__8 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#12 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod10__9 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#13 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod1_reg of size 14x14, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#14 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod1_reg__0 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#15 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod1_reg__1 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#16 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod1_reg__2 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#17 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod20 of size 18x11, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#18 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod20__0 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#19 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod20__1 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#20 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod20__2 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#21 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod20__3 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#22 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod20__4 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#23 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod20__5 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#24 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod20__6 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#25 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod2_reg of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#26 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod2_reg__0 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#27 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_esp_link/u_unwrap/boot_gen/prod2_reg__1 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#28 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod10 of size 14x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#29 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod10__0 of size 18x14, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#30 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod10__1 of size 14x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#31 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod10__10 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#32 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod10__2 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#33 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod10__3 of size 14x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#34 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod10__4 of size 18x14, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#35 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod10__5 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#36 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod10__6 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#37 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod10__7 of size 18x14, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#38 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod10__8 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#39 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod10__9 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#40 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod1_reg of size 14x14, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#41 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod1_reg__0 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#42 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod1_reg__1 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#43 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod1_reg__2 of size 18x18, it is decomposed from a wide multipler into 16 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#44 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod20 of size 18x11, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#45 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod20__0 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#46 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod20__1 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#47 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod20__2 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#48 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod20__3 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#49 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod20__4 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#50 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod20__5 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#51 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod20__6 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#52 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod2_reg of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#53 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod2_reg__0 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#54 Warning
+Wide multiplier  
+Detected multiplier at u_core/u_main_gen/prod2_reg__1 of size 18x18, it is decomposed from a wide multipler into 12 DSP blocks.
+Related violations: <none>
+
+ULMTCS-1#1 Warning
+Control Sets use limits recommend reduction  
+This design uses 1899 control sets (vs. available limit of 15850, determined by 1 control set per CLB). This exceeds the control set use guideline of 7.5 percent. This is at a level where reduction is RECOMMENDED (see UG949). Use report_control_sets to get more details.
+Related violations: <none>
+
+XDCC-7#1 Warning
+Scoped Clock constraint overwritten on the same source  
+A new clock constraint create_clock overrides a previous scoped clock constraint defined on the same source. It is not recommended to override a scoped (typically an IP) clock constraint and could result in unexpected behaviors.
+New: create_clock -period 10.000 -name sys_clk_pin -waveform {0.000 5.000} [get_ports clk] (Source: C:/Projects/chaoscrypt_fpga_core_v2/chaoscrypt_nexys4.xdc (Line: 12))
+Previous: create_clock -period 10.000 [get_ports clk] (Source: C:/Projects/chaoscrypt_fpga_core_v2/chaoscrypt_fpga_core_v2.gen/sources_1/ip/clk_wiz_sys/clk_wiz_sys.xdc (Line: 53))
+Related violations: <none>
+
+

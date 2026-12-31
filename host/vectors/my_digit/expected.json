@@ -1,0 +1,26 @@
+{
+  "name": "my_digit",
+  "source": "C:\\Projects\\host\\test_images\\my_digit.png",
+  "created": "2026-12-08 10:20:11",
+  "inverted": false,
+  "plain": false,
+  "label": 3,
+  "pc_digit": 4,
+  "pc_scores": [
+    -5943,
+    -2528,
+    2286,
+    -962,
+    7349,
+    476,
+    1982,
+    -2623,
+    -2664,
+    -3311
+  ],
+  "fpga_digit": 4,
+  "match": true,
+  "round_trip_ms": 126,
+  "coe": "C:\\Projects\\chaoscrypt_fpga_core_v2\\chaoscrypt_fpga_core_v2.srcs\\sources_1\\new\\model_encrypted.coe",
+  "coe_sha256": "1d94d391b9814f3420da381b250c33b06d86029e4fd8bd753f1950b22cc7251e"
+}
